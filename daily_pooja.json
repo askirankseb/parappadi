@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "days": [
     {
       "date": "2026-12-31",
@@ -14,6 +14,20 @@
       "title_en": "Ganapathi Homam",
       "time": "06:00",
       "text": "രാവിലെ 6 മണിക്ക്"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "ജന്മനക്ഷത്ര പൂജ",
+      "title_en": "Janma Nakshatra Pooja",
+      "time": "",
+      "text": "അനിൽകുമാർ - ചോതി"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "ജന്മനക്ഷത്ര പൂജ",
+      "title_en": "Janma Nakshatra Pooja",
+      "time": "",
+      "text": "സൂരജ് - ചോതി"
     }
   ]
 }
